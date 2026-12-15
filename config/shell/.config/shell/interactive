@@ -2,6 +2,9 @@
 # shell/interactive
 #
 
+# Aliases
+[[ -f ~/.config/shell/aliases ]] && . ~/.config/shell/aliases
+
 # GPG
 export GPG_TTY="${TTY:-"$(tty)"}"
 
