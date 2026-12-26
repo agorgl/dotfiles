@@ -32,10 +32,10 @@ sysstat
 # networking
 bind
 dnsmasq
-gnu-netcat
 iperf3
 mtr
 nmap
+openbsd-netcat
 tcpdump
 traceroute
 wavemon
